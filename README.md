@@ -14,7 +14,7 @@
 - Аналитическое мышление
 
 **Освоенные инструменты:**
-- MS Exel и Google Sheets
+- MS Excel и Google Sheets
 - PostgreSQL
 - Python + Pandas
 
